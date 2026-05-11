@@ -56,7 +56,9 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 **HINT:** search type 1 vs type 2 slowly changing dimensions. 
 
 ```
-Your answer...
+Type 1: the CUSTOMER_ADDRESS architecture overwrites old address values if a customer changes address. No historical data is retained.
+
+Type 2: the CUSTOMER_ADDRESS architecture inserts a new record for each address change and it preserves previous records for the same customer using effective dates and current status flags. Historical changes are retained.
 ```
 
 ***
